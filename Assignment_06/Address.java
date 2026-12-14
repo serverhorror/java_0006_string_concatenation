@@ -35,10 +35,7 @@ public class Address {
         return null;
     }
 
-    public String toString() {
-        // TODO: Join the address fields and return the required format.
-        return super.toString();
-    }
+    // TODO: Add public String toString() here.
 
     public static void main(String[] args) {
         Address address = new Address(
