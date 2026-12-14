@@ -13,6 +13,27 @@ You will use a `toString()` method to format an address.
 
 ---
 
+## Run the Tests
+
+The project has tests for `Address`.
+Complete the constructor, getters, and `toString()` before you run the tests.
+
+On Windows, run:
+
+```powershell
+.\gradlew.bat test
+```
+
+On macOS or Linux, run:
+
+```shell
+./gradlew test
+```
+
+Gradle puts the test report in `build/reports/tests/test/index.html`.
+
+---
+
 ## Part 1: Understand String Concatenation
 
 Java joins text with the `+` operator.
